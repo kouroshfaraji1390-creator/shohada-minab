@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kouroshfaraji1390-creator.github.io/shohada-minab/sitemap.xml
