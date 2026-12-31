@@ -449,6 +449,64 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
  .nav-links a[aria-current="page"]{background:#eef4fa!important;color:var(--navy)!important}
 }
 @media (max-width:340px){.eyebrow{font-size:.82rem;letter-spacing:0;white-space:nowrap}}
+
+/* emotional photographic backgrounds on all six pages (Kourosh) */
+:root{--paper:#041222;--paper2:#0a213c;--ink:#eef4fa;--muted:#d7e5f1;--navy:#071a2e;--navy2:#102f4f;--blue:#9fc0dc;--sky:#a9c6de;--sky2:#d7e5f1;--card:rgba(7,26,46,.86);--line:rgba(215,229,241,.24);--shadow:0 22px 54px rgba(0,0,0,.42)}
+body{--page-bg:url(assets/bg-schoolyard-doll.webp);background:#041222;color:var(--ink)}
+html[data-page="home"] body{--page-bg:url(assets/bg-doll-bench.webp)}
+html[data-page="names"] body{--page-bg:url(assets/bg-names-benches.webp)}
+html[data-page="stories"] body{--page-bg:url(assets/bg-burnt-benches.webp)}
+html[data-page="memorial"] body{--page-bg:url(assets/bg-doll-bench.webp)}
+html[data-page="about"] body{--page-bg:url(assets/bg-burnt-benches.webp)}
+html[data-page="sources"] body{--page-bg:url(assets/bg-doll-bench.webp)}
+body::before{content:"";position:fixed;inset:-2%;z-index:-2;pointer-events:none;background-image:linear-gradient(180deg,rgba(2,11,24,.06),rgba(4,18,36,.24) 46%,rgba(2,11,24,.48)),radial-gradient(circle at 78% 12%,rgba(67,112,156,.24),transparent 42%),var(--page-bg);background-size:cover;background-position:center;background-repeat:no-repeat;filter:saturate(.96) contrast(1.05) brightness(1.10)}
+html[data-page="names"] body::before{background-position:58% center}html[data-page="stories"] body::before{background-position:58% center}html[data-page="home"] body::before{background-position:center 62%}html[data-page="about"] body::before{background-position:42% center}html[data-page="sources"] body::before{background-position:64% center}
+main,footer,.view-nav{position:relative;z-index:1}section>.wrap,footer>.wrap,.hero-content{text-shadow:0 1px 12px rgba(0,0,0,.55)}
+.nav{background:rgba(3,15,30,.68)!important;border-bottom-color:rgba(215,229,241,.22);box-shadow:0 10px 34px rgba(0,0,0,.34)}
+.brand{color:#f2f7fc}.brand small{color:#c3d6e6}
+.nav-links a{color:#e6eef6!important;background:rgba(13,38,64,.72)!important;border:1px solid rgba(215,229,241,.16)}
+.nav-links a:hover{background:rgba(31,68,105,.88)!important}
+.nav-links a.nav-cta{background:rgba(13,38,64,.72)!important;color:#eef4fa!important;box-shadow:inset 0 0 0 2px rgba(169,198,222,.72)}
+.nav-links a[aria-current="page"]{background:#eef4fa!important;color:#071a2e!important;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.hero{color:#eef4fa}.hero-bg img{filter:saturate(.96) contrast(1.05) brightness(1.02)}
+.hero::after{background:linear-gradient(180deg,rgba(2,11,24,.18),rgba(4,18,36,.05) 34%,rgba(3,15,30,.42) 72%,rgba(4,18,34,.72))!important}
+.hero-content{background:linear-gradient(180deg,rgba(4,20,38,.18),rgba(4,20,38,.30))!important;border-color:rgba(215,229,241,.24);backdrop-filter:blur(2px) saturate(1)}
+.hero h1,.hstat b{color:#fff!important}.hero .sub{color:#f2f7fc}.hero .lead,.hero-cap,.hstat span{color:#d7e5f1!important}.eyebrow{color:#d7e5f1}.eyebrow i{background:#d7e5f1}
+.hero-stats{border-top-color:rgba(215,229,241,.34)}
+.btn-gold{background:#eef4fa;color:#071a2e}.btn-gold:hover{background:#fff}
+.btn-ghost{border-color:rgba(215,229,241,.58);color:#eef4fa;background:rgba(7,26,46,.62)}.btn-ghost:hover{background:rgba(20,52,84,.86)}
+.marquee{background:rgba(3,15,30,.86);border-block:1px solid rgba(215,229,241,.16);backdrop-filter:blur(10px)}
+section{background:transparent!important}.dark-sec{background:transparent!important}
+section>.wrap,footer>.wrap{background:linear-gradient(180deg,rgba(5,22,41,.30),rgba(4,17,33,.42));border:1px solid rgba(215,229,241,.20);border-radius:18px;padding:clamp(26px,4vw,52px);box-shadow:var(--shadow);backdrop-filter:blur(2px) saturate(1)}
+footer{background:transparent!important}
+.sec-head h2,.story h3,.pull,.t-item h3,.mother h3,.today-card h3,.name-card h3,.modal-card h3{color:#f4f8fc!important}
+.sec-head p,.intro-text p,.story p,.t-item p,.mother p,.today-card p,.names-count,.names-note,figcaption,.pair span,.sib-photo figcaption{color:#c9daea!important}
+.intro-text p strong{color:#fff}.kicker,.story .meta,.t-item time,.today-card .num,.mother .dot{color:#d7e5f1!important}.kicker::before{background:#d7e5f1}
+.story .src,.photo-band figcaption a,.photo-fig figcaption a,.names-note a{color:#eef4fa!important;text-decoration:underline;text-underline-offset:4px}
+.name-card,.art-fig{background:rgba(7,26,46,.48)!important;border-color:rgba(215,229,241,.22)}
+.name-card span{color:#c3d6e6}.names-search,.chip{background:rgba(7,26,46,.9);color:#eef4fa;border-color:rgba(215,229,241,.28)}
+.names-search::placeholder{color:#b9cadd}.chip[aria-pressed="true"]{background:#eef4fa;color:#071a2e;border-color:#eef4fa}
+.stats-band,.memorial{background:rgba(5,22,41,.42);border:1px solid rgba(215,229,241,.2)}.stats-band::after{background:linear-gradient(180deg,rgba(6,20,36,.58),rgba(6,20,36,.72))}.memorial::after{background:linear-gradient(180deg,rgba(6,20,36,.60),rgba(6,20,36,.74))}
+.view-nav{background:rgba(4,20,38,.9)!important;border-color:rgba(215,229,241,.24);color:#eef4fa}.view-nav #viewLabel{color:#eef4fa!important}
+.sources a{color:#e6eef6}.foot-end{color:#c3d6e6}
+.story blockquote{color:#f4f8fc!important}.modal-card{background:rgba(7,26,46,.96);color:#eef4fa;border:1px solid rgba(215,229,241,.24)}
+@media (max-width:820px){
+ body::before{background-position:center}
+ section>.wrap,footer>.wrap{width:92%;padding:26px 20px;border-radius:15px}
+ .nav-links a{font-size:.9rem}
+}
+html[data-page="memorial"] body::before{background-position:64% 62%}html[data-page="memorial"] section>.wrap{background:rgba(5,22,41,.12)}html[data-page="memorial"] .memorial{background:rgba(5,22,41,.08)}html[data-page="memorial"] .memorial::before{display:none}html[data-page="stories"] section>.wrap{background:linear-gradient(180deg,rgba(5,22,41,.44),rgba(4,17,33,.54))}html[data-page="memorial"] .memorial::after{background:linear-gradient(180deg,rgba(6,20,36,.10),rgba(6,20,36,.22))}html[data-page="sources"] footer>.wrap{background:linear-gradient(180deg,rgba(5,22,41,.56),rgba(4,17,33,.68))}
+.hero-bg img{object-position:68% 62%}
+@media (max-width:820px){.hero-bg img{object-position:68% 62%}}
+.nav-links a{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#d7e5f1!important}
+.nav-links a:hover{background:transparent!important;color:#fff!important;text-decoration:underline;text-underline-offset:6px}
+.nav-links a.nav-cta{background:transparent!important;box-shadow:none!important;color:#eef4fa!important}
+.nav-links a[aria-current="page"]{background:transparent!important;color:#fff!important;box-shadow:none!important;border-bottom:2px solid #e9b45c!important}
+section>.wrap,footer>.wrap,.hero-content{text-shadow:0 1px 3px rgba(0,0,0,.9),0 2px 18px rgba(0,0,0,.75)}
+.memorial h2{text-wrap:balance}
+@media (max-width:820px){.memorial h2{font-size:1.82rem;line-height:1.55}}
+@media print{body::before{display:none}section>.wrap,footer>.wrap{background:#fff;box-shadow:none;border:0}}
+
 </style>
 </head>
 <body>
@@ -474,7 +532,7 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
 <main id="top">
   <!-- HERO -->
   <div class="hero" id="home" data-view="home">
-    <div class="hero-bg"><img width="1920" height="913" fetchpriority="high" decoding="async" src="assets/hero.webp" alt="نقاشی آبرنگی یادبود: حیاط مدرسه‌ای در میناب در سپیده‌دم آبی، نیمکت‌های خالی، کیف‌های بچه‌ها، نخل‌ها، لاله‌های سرخ و پرنده‌های کاغذی در آسمان"></div>
+    <div class="hero-bg"><img width="1920" height="913" fetchpriority="high" decoding="async" src="assets/bg-doll-bench.webp" alt="تصویرسازی نمادین و احساسی عروسک کوچک روی نیمکت سوختهٔ کلاس خالی در نور آبی تیره، کنار دفتر باز و کیف مدرسه"></div>
     <div class="hero-content">
       <span class="eyebrow"><i></i> میناب، هرمزگان &nbsp;•&nbsp; شنبه ۹ اسفند ۱۴۰۴</span>
       <h1>شهدای میناب<span class="h1-sub">مدرسهٔ شجرهٔ طیبه</span></h1>
@@ -491,7 +549,7 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
         <div class="hstat"><b>۷</b><span>پدر و مادری که برای بردن بچه‌ها آمده بودند</span></div>
         <div class="hstat"><b>۱۵۶</b><span>شهید در آمار نهایی؛ با رانندهٔ سرویس، تکنسین داروخانه و جنین شش‌ماهه</span></div>
       </div>
-      <p class="hero-cap">تصویر بالا نقاشی نمادین است، نه عکس واقعی مدرسه یا بچه‌ها.</p>
+      <p class="hero-cap">تصویر بالا و پس‌زمینه‌های عروسک و نیمکت، تصویرسازی نمادین‌اند، نه عکس واقعی مدرسه یا بچه‌ها؛ عکس‌های واقعی با منبع مشخص شده‌اند.</p>
     </div>
   </div>
 
@@ -695,7 +753,7 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
         <div class="kicker">شمع یادبود</div>
         <h2>۱۵۶ چراغ، برای ۱۵۶ نام</h2>
         <p class="sub">۱۵۶ چراغ بر اساس آمار نهایی رسمی است؛ دیوار نام‌ها ۱۵۸ مدخل فهرست منتشرشده را نشان می‌دهد و توضیحش در صفحهٔ اسم شهدا آمده است. هر چراغ کوچک در این دیوار، یاد یکی از شهدای شجرهٔ طیبه است. دکمه را بزنید تا چراغ‌ها یکی‌یکی روشن شوند؛ و اگر دلتان خواست، جمله‌ای برای بچه‌ها بنویسید.</p>
-        <figure class="art-fig"><img loading="lazy" decoding="async" width="1200" height="900" src="assets/candles-night.webp" alt="نقاشی نمادین شمع‌های کوچک روشن در شب آبی سرد کنار لاله‌های سرخ و نخل‌ها"><figcaption>نقاشی نمادین: شمع‌هایی که برای نام‌هایشان روشن می‌مانند.</figcaption></figure>
+        <figure class="art-fig"><img loading="lazy" decoding="async" width="1200" height="900" src="assets/bg-schoolyard-doll.webp" alt="تصویرسازی نمادین عروسک و کیف کوچک کنار شمع یادبود و لاله‌های سرخ در حیاط خالی مدرسه و غروب آبی تیره"><figcaption>تصویرسازی نمادین: عروسک و شمعی که برای نام‌هایشان روشن می‌ماند.</figcaption></figure>
         <div class="lights" id="lights" aria-hidden="true"></div>
         <div class="lights-cap" id="lightsCap" aria-hidden="true">هنوز چراغی روشن نشده است.</div><p class="sr-only" id="lightsStatus" aria-live="polite"></p>
         <div class="mem-actions">
@@ -757,7 +815,7 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
         <div class="kicker">درباره</div>
         <h2 class="serif" style="font-size:clamp(1.9rem,4.4vw,3rem);margin:10px 0 14px;color:#eef4fa">دربارهٔ این یادبود</h2>
         <p style="color:#f2f7fc;max-width:52rem;margin:0 0 14px">این سایت، یادبودی برای شهدای مدرسهٔ شجرهٔ طیبهٔ میناب است؛ جایی برای زنده نگه داشتن یاد بچه‌ها، معلم‌ها و خانواده‌هایی که در صبح ۹ اسفند ۱۴۰۴ از میان ما رفتند. در این صفحه تلاش شده از کودکی، مدرسه و خانواده‌ها گفته شود؛ با روایت‌هایی واقعی که خود خانواده‌ها تعریف کرده‌اند.</p>
-        <p style="color:#f2f7fc;max-width:52rem;margin:0 0 22px">عددها و قصه‌هایی که اینجا خواندید از حرف‌های خانواده‌ها و خبرهایی آمده که منتشر شده‌اند؛ منبع هرکدام را هم همان‌جا گذاشته‌ایم تا خودتان بتوانید بخوانیدشان. نقاشی‌های سایت نمادین‌اند و عکس‌های واقعی هم با ذکر منبع آمده‌اند تا روایت، از خودِ شهر و خانواده‌ها باشد.</p>
+        <p style="color:#f2f7fc;max-width:52rem;margin:0 0 22px">عددها و قصه‌هایی که اینجا خواندید از حرف‌های خانواده‌ها و خبرهایی آمده که منتشر شده‌اند؛ منبع هرکدام را هم همان‌جا گذاشته‌ایم تا خودتان بتوانید بخوانیدشان. تصویرسازی‌های نمادین سایت، از جمله پس‌زمینه‌های عروسک و نیمکت‌های سوخته، عکس واقعی نیستند و عکس‌های واقعی هم با ذکر منبع آمده‌اند تا روایت، از خودِ شهر و خانواده‌ها باشد.</p>
         <div style="border-top:1px solid rgba(255,255,255,.16);padding-top:20px">
           <p style="color:#eef4fa;font-size:1.2rem;margin:0"><strong>نوشته شده توسط کوروش فرجی</strong></p>
           <p style="color:#d7e5f1;margin:2px 0 0">کوروش فرجی، طراح وب‌سایت و پژوهشگر هوش مصنوعی</p>
@@ -775,7 +833,7 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
         <p>این یادبود برای گرامی‌داشت شهدای مدرسهٔ شجرهٔ طیبهٔ میناب ساخته شده است؛ بچه‌ها، معلم‌ها و خانواده‌هایی که در صبح ۹ اسفند ۱۴۰۴ از میان ما رفتند. روایت‌ها و عددهای این صفحه از منابع منتشرشده گرفته شده و چیزی به آن‌ها افزوده نشده است.</p>
       </div>
       <div>
-        <h2 style="font-family:'Noto Naskh Arabic',serif;color:#eef4fa;font-size:1.8rem;margin:0 0 10px">منابع این یادبود</h2><p style="color:#d7e5f1;margin:0 0 14px">روایت‌ها، نام‌ها و عددهای این سایت از همین منابع منتشرشده گرفته شده‌اند.</p>
+        <h2 style="font-family:'Noto Naskh Arabic',serif;color:#eef4fa;font-size:1.8rem;margin:0 0 10px">منابع این یادبود</h2><p style="color:#d7e5f1;margin:0 0 14px">روایت‌ها، نام‌ها و عددهای این سایت از همین منابع منتشرشده گرفته شده‌اند. پس‌زمینه‌های عروسک و نیمکت سوخته تصویرسازی نمادین‌اند؛ عکس‌های واقعی داخل صفحه‌ها با منبع در همین فهرست آمده‌اند.</p>
         <ul class="sources">
           <li><a href="https://www.varzesh3.com/news/2353371/آمار-نهایی-شهدای-حمله-به-مدرسه-شجره-طیبه-اعلام-شد" target="_blank" rel="noopener">آمار نهایی شهدا به نقل از دادستان میناب</a></li>
           <li><a href="https://fa.wikipedia.org/wiki/%D8%AD%D9%85%D9%84%D9%87_%D9%87%D9%88%D8%A7%DB%8C%DB%8C_%D8%A8%D9%87_%D9%85%D8%AF%D8%B1%D8%B3%D9%87_%D9%85%DB%8C%D9%86%D8%A7%D8%A8" target="_blank" rel="noopener">فهرست و مشخصات شهدای مدرسهٔ میناب</a></li>
