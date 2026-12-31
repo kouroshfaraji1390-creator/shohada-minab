@@ -419,6 +419,36 @@ html.js[data-page="home"] .hero[data-view="home"]{display:flex!important}
 .sources a{min-height:44px;display:inline-flex;align-items:center}
 @media (max-width:1200px) and (min-width:821px){.nav-links{display:flex!important;position:static;flex-direction:row;background:transparent;border:0;padding:0;box-shadow:none;max-height:none;overflow:visible}.burger{display:none!important}.nav-links a{padding:8px 9px;font-size:.9rem}}
 figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;align-items:center}
+/* visible page navigation (Kourosh): no menu button, all pages always shown */
+.burger{display:none!important}
+.nav-links{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important;max-height:none!important;overflow:visible!important}
+.nav-links a{white-space:nowrap}
+@media (max-width:820px){
+ .nav-inner{flex-wrap:wrap;gap:6px 10px;padding:8px 2px 10px}
+ .brand{flex:1 1 auto}
+ .nav-links{order:3;flex:1 1 100%;margin-inline-start:0;gap:4px}
+ .nav-links a{flex:1 1 calc(33.333% - 4px);justify-content:center;text-align:center;padding:9px 4px;font-size:.92rem;min-height:44px;background:var(--paper2)}
+ .nav-links a[aria-current="page"]{background:var(--navy);color:#eef4fa}
+ .nav-links a.nav-cta{background:var(--navy);color:#eef4fa!important}
+ body.panel-mode section[data-view].page-first{padding-top:196px}
+ body.panel-mode footer[data-view]{padding-top:196px}
+ .hero-content{padding-top:196px}
+ section[id],main[id]{scroll-margin-top:196px}
+}
+@media (max-width:380px){.nav-links a{font-size:.86rem;padding-inline:2px}}
+.art-fig{margin:28px 0 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.art-fig img{width:100%;height:auto;max-height:520px;object-fit:cover;display:block}
+.art-fig figcaption{padding:12px 18px;color:var(--muted);font-size:.92rem}
+.memorial .art-fig figcaption,.about-band .art-fig figcaption{color:#eef4fa;background:#0b2038}
+/* distinct current page vs candle CTA */
+.nav-links a.nav-cta{background:transparent!important;color:var(--ink)!important;box-shadow:inset 0 0 0 2px var(--blue);font-weight:800}
+.nav-links a[aria-current="page"]{background:var(--navy)!important;color:#eef4fa!important;box-shadow:none}
+@media (prefers-color-scheme:dark){
+ .nav-links a{background:#162f4d!important;color:#e6eef6!important}
+ .nav-links a.nav-cta{background:transparent!important;color:#eef4fa!important;box-shadow:inset 0 0 0 2px var(--sky)}
+ .nav-links a[aria-current="page"]{background:#eef4fa!important;color:var(--navy)!important}
+}
+@media (max-width:340px){.eyebrow{font-size:.82rem;letter-spacing:0;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -430,7 +460,6 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
       <svg class="tulip" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 42V24" stroke="#5b7f9e" stroke-width="3" stroke-linecap="round"/><path d="M24 34c-6 0-10-4-11-10 6 0 10 3 11 10Zm0 0c6 0 10-4 11-10-6 0-10 3-11 10Z" fill="#46698a"/><path d="M14 6c3 3 5 4 7 3 1-2 2-3 3-3s2 1 3 3c2 1 4 0 7-3 0 10-4 16-10 16S14 16 14 6Z" fill="#8e2f2c"/></svg>
       <span>شجرهٔ طیبه<small>یادبود شهدای میناب</small></span>
     </a>
-    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="باز و بسته کردن منوی صفحه‌ها">منو</button>
     <nav class="nav-links" id="navLinks" aria-label="صفحه‌های یادبود">
       <a href="#home" data-page-link="home">خانه</a>
       <a href="#names" data-page-link="names">اسم شهدا</a>
@@ -666,6 +695,7 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
         <div class="kicker">شمع یادبود</div>
         <h2>۱۵۶ چراغ، برای ۱۵۶ نام</h2>
         <p class="sub">۱۵۶ چراغ بر اساس آمار نهایی رسمی است؛ دیوار نام‌ها ۱۵۸ مدخل فهرست منتشرشده را نشان می‌دهد و توضیحش در صفحهٔ اسم شهدا آمده است. هر چراغ کوچک در این دیوار، یاد یکی از شهدای شجرهٔ طیبه است. دکمه را بزنید تا چراغ‌ها یکی‌یکی روشن شوند؛ و اگر دلتان خواست، جمله‌ای برای بچه‌ها بنویسید.</p>
+        <figure class="art-fig"><img loading="lazy" decoding="async" width="1200" height="900" src="assets/candles-night.webp" alt="نقاشی نمادین شمع‌های کوچک روشن در شب آبی سرد کنار لاله‌های سرخ و نخل‌ها"><figcaption>نقاشی نمادین: شمع‌هایی که برای نام‌هایشان روشن می‌مانند.</figcaption></figure>
         <div class="lights" id="lights" aria-hidden="true"></div>
         <div class="lights-cap" id="lightsCap" aria-hidden="true">هنوز چراغی روشن نشده است.</div><p class="sr-only" id="lightsStatus" aria-live="polite"></p>
         <div class="mem-actions">
@@ -697,6 +727,10 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
     </div>
   </section>
 
+  <section data-view="home" style="padding-top:0"><div class="wrap">
+    <figure class="art-fig"><img loading="lazy" decoding="async" width="1200" height="900" src="assets/schoolyard.webp" alt="نقاشی نمادین حیاط خالی مدرسه در میناب با نخل‌ها، آسمان آبی سرد سپیده‌دم، کیف‌های کوچک و لالهٔ سرخ"><figcaption>نقاشی نمادین: حیاطی که هنوز صدای بچه‌ها را در خودش دارد.</figcaption></figure>
+    <figure class="art-fig"><img loading="lazy" decoding="async" width="1200" height="900" src="assets/empty-desk.webp" alt="نقاشی نمادین نیمکت خالی کنار پنجره با نور آبی سرد، دفتر باز، کیف کوچک و شاخهٔ لالهٔ سرخ"><figcaption>نقاشی نمادین: نیمکتی خالی، دفتری که نیمه‌کاره ماند.</figcaption></figure>
+  </div></section>
   <!-- TODAY -->
   <section id="today" data-view="home">
     <div class="wrap">
@@ -787,14 +821,6 @@ figcaption a,.mem-credit a,.stats-credit a{min-height:44px;display:inline-flex;a
 <script>
 (function(){
   var fa = function(n){ return Number(n).toLocaleString("fa-IR"); };
-
-  /* mobile nav */
-  var burger = document.getElementById("burger"), links = document.getElementById("navLinks");
-  burger.addEventListener("click", function(){
-    var open = links.classList.toggle("open");
-    burger.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-  links.addEventListener("click", function(e){ if(e.target.tagName === "A"){ links.classList.remove("open"); burger.setAttribute("aria-expanded","false"); } });
 
   /* names marquee */
   var names = ["ماکان نصیری","رها زارعی","فریماه مفاخری","امیرعلی بوستانی","امیرمحمد بوستانی","میکائیل میردورقی","علیرضا شهرجو","حنانه مهدی‌خواه","حنانه ذاکری‌خواهان","محمد آبادی‌زاده","لیانا محمدی","حامی صادقی","آسنا رئیسی","محمدحسام رئیسی","سلما ذاکری","اسرا ذاکری","فاطمه رهدار","نیایش صالحی","ستایش علی‌حسینی","مهدیه احمدزاده","امین احمدزاده","زهره شهریاری","ماندا سالاری","ندا صلحی‌زاده","الهام کریمی","محمد شیرگیر"];
